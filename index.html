@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ <title>Happy Propose Day ❤️</title>
+ <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="floating"></div>
+<!-- PAGE 1 -->
+<section class="page active">
+ <h1>💖 Happy Propose Day 💖</h1>
+ <p class="type" data-text="Hi Jossie,"></p>
+ <p class="type" data-text="So, I made something special 😅"></p>
+ <p class="type" data-text="I’m shy haha 🤣😋"></p>
+ <button onclick="nextPage()">Continue</button>
+</section>
+<!-- PAGE 2 -->
+<section class="page">
+ <p class="type" data-text="Before you press play…"></p>
+ <p class="type" data-text="This wasn’t random."></p>
+ <p class="type" data-text="Every call, every laugh, every moment with you led me here ❤️"></p>
+ <button onclick="nextPage()">Continue</button>
+</section>
+<!-- PAGE 3 -->
+<section class="page">
+ <h2 class="type" data-text="Just me… talking to you 💕"></h2>
+ <p class="type" data-text="Press play when you’re ready"></p>
+ <div class="video-box">
+   <video controls playsinline>
+     <source src="video.mp4" type="video/mp4" />
+   </video>
+ </div>
+ <button onclick="nextPage()">Continue</button>
+</section>
+<!-- PAGE 4 -->
+<section class="page">
+ <h1 class="type" data-text="Will you be mine? 💍"></h1>
+ <div class="buttons">
+   <button onclick="yes()">YES 💖</button>
+   <button id="noBtn" onmouseenter="moveNo()">NO 🤍</button>
+ </div>
+</section>
+<!-- PAGE 5 -->
+<section class="page">
+ <h1>YAYYYYY!!! 🎉💖</h1>
+ <p>You just made me the happiest person ever.<br />I choose you. Always.</p>
+</section>
+<div id="confetti"></div>
+<script src="script.js"></script>
+</body>
+</html>
